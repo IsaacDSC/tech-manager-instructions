@@ -6,6 +6,18 @@ Cada pasta é um tema. O `README.md` da pasta explica o tema por inteiro — a t
 
 Estes textos são material de estudo e prática de gestão. Onde o assunto toca lei, ética ou dado pessoal, o manual orienta a conversa e a decisão. Ele não substitui assessoria jurídica.
 
+## No navegador
+
+Na raiz do repositório:
+
+```bash
+make start
+```
+
+O comando instala a dependência, sobe um servidor local e abre os manuais formatados. A barra lateral lista cada tema e os capítulos, na ordem do próprio manual. Links entre documentos continuam funcionando.
+
+`OPEN=0 make start` sobe o servidor sem abrir o navegador. A porta padrão é 3000; `PORT=4000 make start` muda.
+
 ## Como ler
 
 1. Comece pelo `README.md` do tema em que você está atuando agora.

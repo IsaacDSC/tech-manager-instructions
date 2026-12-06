@@ -1,0 +1,15 @@
+{
+  "name": "tech-manager-instructions",
+  "private": true,
+  "type": "module",
+  "description": "Leitor local dos manuais do tech manager.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "markdown-it": "^14.1.0"
+  }
+}
