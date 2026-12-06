@@ -26,21 +26,86 @@ Empatia não é concordar. É representação fiel do outro, precisa o bastante 
 
 ## O que a neurociência sustenta — e o que não sustenta
 
-Útil para o líder, com a ressalva de que são achados de laboratório e clínica, não botões de gestão:
+Útil para o líder, com a ressalva de que são achados de laboratório e clínica, não botões de gestão. Cada item diz o que o achado permite concluir e mostra a cena em que isso aparece na semana.
 
-- **Ameaça estreita a atenção.** Sob estresse agudo, trabalha-se pior com nuance, memória de trabalho e perspectiva. Por isso decisão estrutural não deveria ser tomada no pico do incidente, só a decisão que restaura o serviço.
-- **Nomear o afeto ajuda.** Há evidência de que rotular a emoção (“estou ansioso”) reduz a reatividade. É uma ferramenta pequena e honesta, não um ritual mágico.
-- **Sono e decisão.** Privação de sono piora controle de impulso e avaliação de risco. Plantonista exausto não deveria fechar arquitetura nem feedback de carreira.
-- **Segurança e aprendizagem.** Ambientes em que o erro é punido socialmente fazem as pessoas esconder informação. O mecanismo importa menos do que o fato organizacional: você fica cego.
+### Ameaça estreita a atenção
 
-Descarte estas peças de folclore, ainda comuns em treinamento corporativo:
+Sob estresse agudo, o organismo prioriza o que parece perigo imediato. Cai a capacidade de segurar vários fatos ao mesmo tempo, de ver nuance e de imaginar o efeito da decisão daqui a um mês. No pico, cabe a decisão que restaura o serviço. Decisão de estrutura espera o pico passar.
 
-- Cérebro “réptil / límbico / neocórtex” como três camadas que um líder “acessa”. O modelo do cérebro trino não descreve a neuroanatomia atual.
-- Pessoa “de cérebro esquerdo” analítica e “de cérebro direito” criativa. Os hemisférios não funcionam como departamentos de personalidade.
-- “Dopamina de meta” e “hackeie o cortisol do time” como alavanca gerencial. Neurotransmissor não é KPI.
-- Afirmações grandiosas do tipo “90% das decisões são emocionais” sem método. Emoção participa do julgamento. O número exato de slide não é evidência.
+**Exemplo.** São 22h, o pagamento parou, o diretor está no canal e alguém pergunta se reescrevemos o serviço de conciliação “aproveitando a queda”. A decisão daquela hora é rollback, aviso a quem espera o pagamento e escalação de quem opera. A conversa sobre reescrever a arquitetura fica para o dia seguinte, com sono e com o log na mesa. Feita no pico, a reescrita nasce estreita, só para calar a ameaça, e o time carrega esse desenho por anos.
 
-Use biologia como humildade: você é um organismo com limite. Não use biologia como retórica para vencer argumento.
+### Nomear o afeto ajuda
+
+Afeto, aqui, é o estado do corpo antes de virar discurso: aperto no peito, calor no rosto, pressa, vontade de atacar ou de sumir. Nomear é dizer, com uma palavra comum, o que está acontecendo com você: “estou com raiva”, “estou ansioso”, “estou na defensiva”.
+
+Há pesquisa de laboratório, chamada de rotulação afetiva, em que colocar o sentimento em palavras reduz a resposta de alarme, em comparação com só sentir ou com tentar se distrair. O efeito é pequeno. A frase não resolve o incidente, não acalma o outro e não precisa ser dita para a sala.
+
+**Exemplo.** O stakeholder escreve no canal do time: “atrasaram de novo, isso é falta de compromisso”. O rosto esquenta e o rascunho já diz “o atraso foi porque o escopo mudou três vezes”. Antes de enviar, você nomeia, em voz baixa ou numa nota só sua: “estou com raiva e na defensiva”. A frase fica com você. Ela separa o estado da resposta. A mensagem que sai descreve o fato: o que mudou de escopo, o que cabe nesta semana, o que fica de fora. Sem o nome, a raiva escreve o parágrafo. Com o nome, a raiva continua lá, e ainda assim a frase é escolha sua.
+
+Dizer “estou ansioso” para o canal inteiro, no meio da queda, não substitui o plano de restauração. Pedir que cada pessoa nomeie emoção em público pode virar exposição. A ferramenta é o intervalo entre o estímulo e o que você publica.
+
+### Sono e decisão
+
+Dormir pouco piora o freio do impulso e a leitura de risco. A pessoa exausta simplifica: aceita um risco que de dia recusaria, ou crava uma opção só para a conversa acabar.
+
+**Exemplo.** Depois de duas noites de plantão, você puxa a conversa de promoção “para não perder o ciclo”. Uma discordância pequena vira veredito: “não está pronto”. O mesmo caso, lido de manhã e com o critério escrito, tinha exemplos dos dois lados. Promoção, desligamento, feedback de carreira e desenho de arquitetura esperam uma noite dormida. Quem está no turno exausto decide o rollback, não o futuro de uma pessoa.
+
+### Segurança e aprendizagem
+
+Quando errar em público custa humilhação, o aviso para de subir. O líder fica sem o dado. O detalhe do circuito cerebral importa menos do que esse efeito: a informação some antes de chegar em você.
+
+**Exemplo.** Na sexta, um caso sem teste chega ao cliente. Na retrospectiva, alguém conta isso. Outra pessoa ironiza, e a frase “isso é o básico” já está na ponta da língua. Se ela sai, o time aprende o preço de falar cedo: na sexta seguinte ninguém avisa antes do cliente.
+
+O que fazer nesse caso tem três passos, na mesma semana.
+
+1. **Cortar a culpa na hora, em público.** “O buraco existiu. Agora a pergunta é o que deixou ele passar, não quem falhou.” A pessoa que trouxe o fato precisa ver que falar não custou humilhação. Sem isso, o resto da revisão acontece com a sala calada.
+2. **Fazer um postmortem curto com os 5 porquês, sobre o sistema.** Uma pessoa facilita, o fato fica escrito, e cada resposta aponta para condição, ferramenta ou fila. Não para caráter.
+   1. Por que o cliente viu o erro? O caso não tinha teste.
+   2. Por que o teste não existia? O caso não estava no material usado para escrever o teste.
+   3. Por que não estava? A exceção só existia na cabeça de quem opera.
+   4. Por que só na cabeça? Não há um lugar em que a exceção seja escrita antes do código.
+   5. Por que não há? A revisão olha o caminho feliz e deixa a exceção de fora.
+3. **Sair com uma ação só, dono e data.** Exemplo: a partir da próxima revisão de fluxo, a exceção real entra no mapa antes de estimar o teste. Na retrospectiva seguinte, a primeira pergunta é se essa ação aconteceu. Se a corrente tivesse parado em “a pessoa foi descuidada”, não haveria o que acompanhar, e o aviso morreria de novo.
+
+O sinal de que funcionou é concreto: na quinta, alguém traz um buraco parecido antes de ir para produção, com tempo de corrigir.
+
+## O que não sustenta
+
+Estas peças ainda aparecem em treinamento corporativo. O exemplo é a frase típica, e o que fazer com o caso real.
+
+### Cérebro em três camadas
+
+A história, popularizada a partir de Paul MacLean, diz que carregamos três cérebros empilhados e que o líder “acessa” a camada certa. Cada nome, nessa história, seria isto:
+
+| Camada | O que o treinamento diz que ela faz |
+| --- | --- |
+| Réptil | A mais antiga. Instinto, sobrevivência, rotina, território, ataque ou fuga. É a camada que o workshop culpa quando o time “trava” ou resiste. |
+| Límbico | A do meio. Emoção, medo, vínculo, memória afetiva. Seria a camada do clima, da lealdade e da reação antes de “pensar”. |
+| Neocórtex | A de cima, “humana”. Razão, linguagem, planejamento. Seria a camada em que o líder quer colocar o time para decidir com clareza. |
+
+A história trata as três como andares: alguém estaria no réptil e precisaria subir ao neocórtex. Isso não descreve a neuroanatomia atual. Hábito, emoção e planejamento usam redes que trabalham juntas o tempo todo. Não há um interruptor que desliga um andar e liga o outro.
+
+**Exemplo.** Num workshop, pedem para você “tirar o time do cérebro réptil” porque estão resistindo à troca de ferramenta. No caso, o plantão já estourou e o sistema novo não tem migração. Tratar a resistência como camada cerebral esconde o que dá para mudar: carga, caminho de migração e o que sai da fila para a ferramenta nova caber.
+
+### Hemisfério como personalidade
+
+Não há pessoa “de cérebro esquerdo”, analítica, nem “de cérebro direito”, criativa. Os dois hemisférios participam dos dois trabalhos.
+
+**Exemplo.** Alguém deixa a engenheira fora do discovery com a frase “ela é cérebro esquerdo e vai matar a ideação”. O que se perde é quem já viu o que quebra em produção. O critério para chamar a pessoa é esse repertório, não um hemisfério inventado.
+
+### Neurotransmissor como alavanca de gestão
+
+Dopamina e cortisol fazem parte da fisiologia. Eles não são botão de meta nem indicador do time. “Hackear a dopamina da sprint” ou “baixar o cortisol da squad” não diz o que mudar na agenda, na fila ou na conversa.
+
+**Exemplo.** Um treinamento sugere comemoração de ponto para “gerar dopamina” e, com isso, subir a velocidade. A squad comemora e segue interrompida todo dia pelo mesmo pedido urgente. A comemoração pode ser genuína. A velocidade muda quando esse pedido troca de lugar, em público, com algo já comprometido. Isso se desenha na semana. Não se dosa num transmissor.
+
+### Percentual emocional de slide
+
+Emoção participa do julgamento. Um número solto do tipo “90% das decisões são emocionais”, sem método, não diz o que fazer na terça.
+
+**Exemplo.** Na prioridade, alguém encerra com “a decisão é 90% emocional, então vamos no feeling do sponsor”. O caso tem dado de abandono do fluxo e custo de operar a exceção. O feeling do sponsor entra como hipótese, ao lado do dado, e os dois ficam escritos. O percentual do slide não desempata.
+
+Use biologia como humildade: você é um organismo com limite. Biologia emprestada para encerrar uma discussão deixa o argumento sem fato.
 
 ## Práticas que cabem no cargo
 
