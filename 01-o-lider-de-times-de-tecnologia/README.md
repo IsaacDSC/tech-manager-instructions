@@ -26,6 +26,7 @@ Há um limite honesto: liderança não conserta estratégia ruim, arquitetura in
 Teorias e abordagens  →  lente para diagnosticar o momento
 Tipos de líder        →  repertório de comportamento, com custo de cada estilo
 Habilidades           →  o que praticar até virar competência do papel
+Maturidade da equipe  →  como medir o time e o que o EM faz para ele subir de nível
 Autogestão            →  condição para sustentar o papel por anos
 Inteligência emocional
 e neurociência        →  qualidade do julgamento sob pressão e da relação
@@ -47,13 +48,14 @@ O resultado saudável é um time que entrega sem a presença constante do líder
 
 ## Como usar esta pasta
 
-Leia [Teorias e abordagens](./teorias-e-abordagens.md) para ter linguagem. Use [Tipos de líder](./tipos-de-lider.md) quando perceber que está preso num único estilo. Use [Habilidades e competências](./habilidades-e-competencias.md) para montar um plano de desenvolvimento seu ou de quem você lidera. Volte a [Autogestão](./autogestao.md) quando a agenda estiver cheia e o julgamento, raso. Use [Inteligência emocional e neurociência](./inteligencia-emocional-e-neurociencia.md) antes de conversas de alta carga: feedback duro, incidente, mudança de escopo, desligamento.
+Leia [Teorias e abordagens](./teorias-e-abordagens.md) para ter linguagem. Use [Tipos de líder](./tipos-de-lider.md) quando perceber que está preso num único estilo. Use [Habilidades e competências](./habilidades-e-competencias.md) para montar um plano de desenvolvimento seu ou de quem você lidera. Use [Maturidade das equipes](./maturidade-das-equipes.md) para diagnosticar o time e escolher o que treinar no trimestre. Volte a [Autogestão](./autogestao.md) quando a agenda estiver cheia e o julgamento, raso. Use [Inteligência emocional e neurociência](./inteligencia-emocional-e-neurociencia.md) antes de conversas de alta carga: feedback duro, incidente, mudança de escopo, desligamento.
 
 ## Mapa
 
 - [Teorias e abordagens para a liderança](./teorias-e-abordagens.md)
 - [Tipos de líder](./tipos-de-lider.md)
 - [Habilidades e competências da liderança](./habilidades-e-competencias.md)
+- [Maturidade das equipes](./maturidade-das-equipes.md)
 - [Autogestão](./autogestao.md)
 - [Inteligência emocional e neurociência na liderança](./inteligencia-emocional-e-neurociencia.md)
 
@@ -68,4 +70,5 @@ Leia [Teorias e abordagens](./teorias-e-abordagens.md) para ter linguagem. Use [
 - Que comportamento de liderança este momento pede, e qual é o custo de insistir no meu estilo preferido?
 - O time está lento por falta de clareza, por falta de habilidade, por medo ou por um sistema sobrecarregado?
 - Estou desenvolvendo pessoas ou acumulando decisões que deveriam ter dono no time?
+- Em que nível esta equipe está, em qual dimensão, e qual comportamento único faz ela subir?
 - Minha agenda ainda deixa espaço para pensar, ou só reajo?
