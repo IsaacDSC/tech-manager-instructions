@@ -34,6 +34,7 @@ O comando instala a dependência, sobe um servidor local e abre os manuais forma
 | [Estratégia de Produtos Digitais](./03-estrategia-de-produtos-digitais/README.md) | Como ligar visão, encaixe no mercado, discovery e o ritmo do time |
 | [Lean Startup](./04-lean-startup/README.md) | Como aprender com experimentos, MVP e pivot sem confundir movimento com evidência |
 | [IA na Disrupção dos Negócios](./05-ia-na-disrupcao-dos-negocios/README.md) | Como escolher usos de IA, discutir ética e tratar privacidade e impacto social antes de colocar em produção |
+| [Relatos e aprendizados](./06-relatos-e-aprendizados/README.md) | Como foi, na prática, viver os erros e as viradas de chave que os manuais descrevem |
 
 ## Ordem sugerida para quem está começando no papel
 
